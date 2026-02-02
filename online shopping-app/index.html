@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping cheddam randi</title>
+  </head>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background-color: lightgrey;
+    }
+    h1 {
+      text-align: center;
+    }
+    .online-shopping-container {
+      max-width: 800px;
+      margin: 10px auto;
+      background-color: white;
+      padding: 10px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      gap: 5px;
+    }
+    .product-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border: 1px solid black;
+      padding: 10px;
+      border-radius: 5px;
+      margin: 5px;
+    }
+    button {
+      padding: 5px;
+      cursor: pointer;
+      background-color: blue;
+      color: white;
+      border: none;
+      border-radius: 5px;
+    }
+    button:hover {
+      background-color: darkblue;
+    }
+    #Feedback {
+      text-align: right;
+      position: fixed;
+      top: 10px;
+      right: 10px;
+      background-color: yellow;
+      padding: 10px;
+      color: black;
+      display: none;
+    }
+    #totalAmt {
+      text-align: right;
+      margin-right: 20px;
+    }
+  </style>
+  <body>
+    <div class="online-shopping-container">
+      <h1>Online Shopping</h1>
+      <p id="Feedback"></p>
+      <h2>Available Products</h2>
+      <div class="product-container" id="productsContainer"></div>
+      <h2>My Cart</h2>
+      <div id="cartContainer"></div>
+      <h2 id="totalAmt"></h2>
+      <h2>Actions</h2>
+      <button id="sortByPriceBtn">Sort by price</button>
+      <button id="clearCartBtn">Clear cart</button>
+      <button id="testingBtn">testing</button>
+      <script src="script.js"></script>
+    </div>
+  </body>
+</html>
